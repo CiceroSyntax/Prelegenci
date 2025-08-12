@@ -9,9 +9,9 @@ CORS(app, resources={r"/api/*": {"origins": "*"}})
 
 # ⬇️ USTAW BEZWZGLĘDNĄ ŚCIEŻKĘ DO BAZY!
 # ZMIEŃ TĘ ŚCIEŻKĘ NA SWOJĄ!
-DATABASE_PATH = r"C:\Users\jakh\Desktop\ProjektMinitaj\prelegenci.db"
+
 # Alternatywnie, jeśli backend.py jest w tym samym katalogu co baza:
-# DATABASE_PATH = os.path.join(os.path.dirname(__file__), "prelegenci.db")
+DATABASE_PATH = os.path.join(os.path.dirname(__file__), "prelegenci.db")
 
 def get_db_connection():
     """Tworzy połączenie z bazą danych"""
